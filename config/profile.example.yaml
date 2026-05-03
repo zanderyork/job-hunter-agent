@@ -1,0 +1,26 @@
+full_name: Jane Doe
+email: jane@example.com
+phone: "+1-555-555-5555"
+location: San Francisco, CA
+links:
+  linkedin: https://linkedin.com/in/janedoe
+  github: https://github.com/janedoe
+  portfolio: https://janedoe.dev
+resume_path: artifacts/resume.pdf
+summary: >
+  Senior software engineer with 8 years of experience building distributed
+  systems in Go and Python. Led platform migration at $PREVIOUS_CO that cut
+  p99 latency 40%.
+experience:
+  - title: Senior Software Engineer
+    company: Previous Co
+    dates: 2021–present
+    bullets:
+      - Built X that did Y, reducing Z by N%.
+      - Led migration of A to B across N teams.
+skills: [Python, Go, PostgreSQL, Kubernetes, AWS, distributed systems]
+canned_answers:
+  why_this_company: I'm drawn to your work on ___ because ___.
+  greatest_strength: I scope ambiguous problems quickly and ship pragmatic fixes.
+work_authorization: US Citizen
+target_salary_min: 180000

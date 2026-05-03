@@ -1,0 +1,3 @@
+# Run the agent every weekday at 09:00 local time.
+# Add to your user crontab with: crontab -e
+0 9 * * 1-5 cd /path/to/job-hunter-agent && /path/to/.venv/bin/python -m job_hunter.runner >> artifacts/cron.log 2>&1

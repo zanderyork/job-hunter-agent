@@ -1,0 +1,32 @@
+sources:
+  - type: greenhouse
+    enabled: true
+    params: { board: stripe }
+  - type: lever
+    enabled: true
+    params: { company: netflix }
+  - type: ashby
+    enabled: false
+    params: { org: example }
+
+filters:
+  remote_ok: true
+  locations: [San Francisco, New York, Remote]
+  exclude_keywords: [unpaid, internship, php]
+  require_keywords: []
+  min_salary: 120000
+  seniority_allowlist: [senior, staff, lead]
+
+models:
+  parser: claude-haiku-4-5
+  scorer: claude-haiku-4-5
+  tailor: claude-sonnet-4-6
+  field_mapper: claude-haiku-4-5
+
+thresholds:
+  score_to_tailor: 0.7
+  score_to_apply: 0.85
+  daily_application_cap: 20
+
+db_path: artifacts/state.db
+artifacts_dir: artifacts
